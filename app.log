@@ -1,0 +1,241 @@
+2025-12-23 18:12:54,154 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.95.199:5000
+2025-12-23 18:12:54,155 INFO: [33mPress CTRL+C to quit[0m
+2025-12-23 18:13:15,549 INFO: 127.0.0.1 - - [23/Dec/2025 18:13:15] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-23 18:13:15,684 INFO: 127.0.0.1 - - [23/Dec/2025 18:13:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 18:15:21,698 WARNING: Failed login attempt from IP 127.0.0.1
+2025-12-23 18:15:21,699 INFO: 127.0.0.1 - - [23/Dec/2025 18:15:21] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 18:22:03,109 INFO: 127.0.0.1 - - [23/Dec/2025 18:22:03] "[33mGET / HTTP/1.1[0m" 404 -
+2025-12-23 18:36:43,954 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.95.199:5000
+2025-12-23 18:36:43,954 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-23 18:36:54,808 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 18:36:54,808 - INFO - 127.0.0.1 - - [23/Dec/2025 18:36:54] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 18:37:57,647 - INFO - 127.0.0.1 - - [23/Dec/2025 18:37:57] "GET / HTTP/1.1" 200 -
+2025-12-23 18:38:11,837 - INFO - 172.26.80.1 - - [23/Dec/2025 18:38:11] "GET / HTTP/1.1" 200 -
+2025-12-23 19:15:45,344 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:45,358 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:45,467 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:45,467 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:45,573 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:45,573 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:45,679 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:45,679 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:45,786 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:45,787 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:45,893 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:45,893 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:45] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,017 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,018 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,120 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,121 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,224 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,224 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,328 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,329 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,433 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,447 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,552 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,552 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,656 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,657 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,759 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,760 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,862 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,862 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:46,965 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:46,966 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:46] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,069 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,069 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,172 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,172 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,276 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,276 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,380 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,380 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,484 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,485 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,588 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,589 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,693 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,694 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,798 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,798 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:47,902 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:47,902 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:47] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,008 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,009 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,112 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,113 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,219 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,220 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,324 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,324 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,435 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,435 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,539 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,539 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,644 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,644 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,751 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,751 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,855 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,855 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:48,959 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:48,960 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:48] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,064 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,064 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,167 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,167 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,271 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,272 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,376 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,376 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,480 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,480 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,585 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,586 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,690 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,691 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,793 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,794 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:49,897 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:49,897 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:49] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:50,003 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:50,003 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:50,108 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:50,108 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:50,212 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:50,213 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:50,316 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:50,317 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:50,421 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:50,421 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:15:50,525 - WARNING - Failed login attempt from IP 127.0.0.1
+2025-12-23 19:15:50,525 - INFO - 127.0.0.1 - - [23/Dec/2025 19:15:50] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2025-12-23 19:27:20,092 - INFO - 172.26.80.1 - - [23/Dec/2025 19:27:20] "GET / HTTP/1.1" 200 -
+2025-12-23 19:41:30,692 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.95.199:5000
+2025-12-23 19:41:30,693 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-23 19:41:54,736 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:54,737 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:54] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:54,841 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:54,842 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:54] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:54,946 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:54,947 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:54] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,051 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,052 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,156 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,157 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,261 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,261 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,365 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,365 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,470 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,470 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,580 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,581 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,684 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,685 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,789 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,789 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:55,899 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:55,899 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:55] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,011 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,012 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,116 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,116 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,221 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,221 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,325 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,326 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,430 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,430 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,534 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,534 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,638 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,638 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,742 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,742 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,846 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,847 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:56,951 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:56,953 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:56] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,057 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,058 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,161 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,162 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,265 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,266 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,370 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,370 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,475 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,476 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,579 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,580 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,684 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,685 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,789 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,789 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:57,894 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:57,894 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:57] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,011 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,011 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,114 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,114 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,217 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,217 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,322 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,322 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,429 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,429 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,532 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,532 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,636 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,636 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,741 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,741 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,846 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,847 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:58,951 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:58,951 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:58] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,055 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,055 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,158 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,159 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,263 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,263 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,367 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,367 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,471 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,472 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,576 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,576 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,680 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,681 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,784 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,785 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:41:59,888 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:41:59,889 - INFO - 127.0.0.1 - - [23/Dec/2025 19:41:59] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+2025-12-23 19:56:38,839 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.95.199:5000
+2025-12-23 19:56:38,840 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-23 19:57:40,486 - WARNING - BLOCKED access attempt from banned IP: 127.0.0.1
+2025-12-23 19:57:40,488 - INFO - 127.0.0.1 - - [23/Dec/2025 19:57:40] "[31m[1mGET /login HTTP/1.1[0m" 403 -
+2025-12-23 20:15:25,119 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.26.95.199:5000
+2025-12-23 20:15:25,119 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-23 20:15:38,284 - INFO - Successful login for user: admin
+2025-12-23 20:15:38,285 - INFO - 127.0.0.1 - - [23/Dec/2025 20:15:38] "POST /login HTTP/1.1" 200 -
+2025-12-23 20:28:05,203 - INFO - Successful login for user: admin
+2025-12-23 20:28:05,207 - INFO - 127.0.0.1 - - [23/Dec/2025 20:28:05] "POST /login HTTP/1.1" 200 -
